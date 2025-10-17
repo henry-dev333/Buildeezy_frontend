@@ -1,0 +1,131 @@
+import i18next from "i18next";
+import { FIELD_TYPES } from "./login";
+import { IMAGE_FILE_TYPES, OFFICE_FILE_TYPES } from "../file";
+
+export const CATALOGUE_QUESTIONS = [
+    {
+        id: "category",
+        label: i18next.t("catalogue.productForm.category.select_product_catalogue"),
+        placeholder: i18next.t("catalogue.productForm.category.placeholder"),
+        type: FIELD_TYPES.select,
+        options: [],
+        value: "",
+        validation: {
+            required: true,
+            error: "",
+            valid: false,
+        },
+    },
+    {
+        id: "productType",
+        label: i18next.t("catalogue.productForm.type.select_product_subCatalogue"),
+        placeholder: i18next.t("catalogue.productForm.type.placeholder"),
+        type: FIELD_TYPES.select,
+        options: [],
+        value: "",
+        validation: {
+            required: true,
+            error: "",
+            valid: false,
+        },
+    },
+    {
+        id: "productTitle",
+        label: i18next.t("catalogue.productForm.productTitle.select_product_type") || "Product Type",
+        placeholder: i18next.t("catalogue.productForm.productTitle.placeholder") || "Select product title",
+        type: FIELD_TYPES.select,
+        options: [],
+        value: "",
+        validation: {
+            required: true,
+            error: "",
+            valid: false,
+        },
+    },
+       {
+        id: "productname",
+        label: i18next.t("catalogue.productForm.productname.select_product_name") || "Product Name",
+        placeholder: i18next.t("catalogue.productForm.productname.placeholder") || "Enter product name",
+        type: FIELD_TYPES.text,
+        options: [],
+        value: "",
+        validation: {
+            required: true,
+            error: "",
+            valid: false,
+        },
+    },
+    {
+        id: "photos",
+        label: i18next.t("catalogue.productForm.photos.label"),
+        placeholder: i18next.t("catalogue.productForm.photos.placeholder"),
+        type: FIELD_TYPES.upload,
+        fileTypes: IMAGE_FILE_TYPES,
+        isAssets: true,
+        multipleFiles: true,
+        value: [],
+        validation: {
+            required: true,
+            error: "",
+            valid: false,
+        },
+        note: i18next.t("catalogue.productForm.photos.note"),
+    },
+    {
+        id: "information",
+        label: i18next.t("catalogue.productForm.information.label"),
+        placeholder: i18next.t("catalogue.productForm.information.placeholder"),
+        type: FIELD_TYPES.description,
+        value: "",
+        validation: {
+            required: true,
+            error: "",
+            valid: false,
+            maxLength: 140,
+        },
+    },
+    {
+        id: "specification",
+        label: i18next.t("catalogue.productForm.specification.button"),
+        type: FIELD_TYPES.upload,
+        fileTypes: OFFICE_FILE_TYPES,
+        multipleFiles: false,
+        value: "",
+        validation: {
+            required: false,
+            error: "",
+            valid: false,
+        },
+        isPDF: true,
+    },
+    {
+        id: "price",
+        label: i18next.t("catalogue.productForm.price.label"),
+        placeholder: i18next.t("catalogue.productForm.price.placeholder"),
+        type: FIELD_TYPES.text,
+        value: "",
+        validation: {
+            required: true,
+            error: "",
+            valid: false,
+        },
+    },
+    {
+        id: "promotions",
+        label: i18next.t("catalogue.productForm.promotions.label"),
+        placeholder: i18next.t("catalogue.productForm.promotions.placeholder"),
+        type: FIELD_TYPES.select,
+        options: [
+            { id: "discount", label: "Discount" },
+            { id: "buy_one_get_one", label: "Buy One Get One Free" },
+            { id: "free_shipping", label: "Free Shipping" },
+            { id: "limited_offer", label: "Limited Time Offer" },
+        ],
+        value: "",
+        validation: {
+            required: false,
+            error: "",
+            valid: false,
+        },
+    },
+];

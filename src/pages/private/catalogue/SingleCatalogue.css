@@ -1,0 +1,26 @@
+.single-catalogue-chips { display: flex; gap: 8px; align-items: center; }
+.chip-type {
+  border-radius: 12px !important;
+  border: 1.5px solid rgba(163,125,221,0.6) !important;
+  background-color: rgba(241,233,250,0.6) !important;
+  color: #6a1b9a !important;
+  padding: 4px 14px !important;
+  font-weight: 500 !important;
+}
+.chip-new {
+  border-radius: 12px !important;
+  border: 1.5px solid rgba(25,118,210,0.25) !important;
+  background-color: rgba(227,242,255,0.6) !important;
+  color: #1976d2 !important;
+  padding: 4px 14px !important;
+  font-weight: 500 !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 6px !important;
+}
+.chip-new.hidden { display: none !important; }
+.chip-new-dot { width: 10px; height: 10px; background: #1976d2; border-radius: 50%; display: inline-block; }
+
+.price-pill { border: 2px solid #59862E; border-radius: 10px; padding: 6px 10px; min-width: 110px; text-align: center; background-color: rgba(46,125,50,0.03); }
+.price-pill .label { display: block; color: #212121; font-size: 12px; }
+.price-pill .price { color: #59862E; font-weight: 700; }
